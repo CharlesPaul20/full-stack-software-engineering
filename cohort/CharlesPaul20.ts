@@ -1,4 +1,4 @@
-
+// Week 0: Join the PLP cohort
 interface CohortMember {
   name: string;
   location: string;
